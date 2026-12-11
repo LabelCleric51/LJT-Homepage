@@ -25,13 +25,11 @@ My research broadly lies at the intersection of **Natural Language Processing** 
 
 ## Skills
 
-The skills and research areas recorded for Junteng Liu are the research fields and topics below (no programming languages, frameworks, or tool-specific skills were provided in the source information):
-
-- Natural Language Processing (NLP)
-- Machine Learning (ML)
-- Large Language Model (LLM) reasoning and reinforcement learning
-- Hallucination in Vision-Language Models (VLM)
-- LLM truthfulness and interpretability
+- **Research fields:** Natural Language Processing (NLP); Machine Learning (ML)
+- **Research interests and topics:**
+  - LLM Reasoning and Reinforcement Learning
+  - Hallucination in Vision-Language Models (VLM)
+  - LLM Truthfulness and Interpretability
 
 ## Academic Background
 
