@@ -11,6 +11,6 @@ citation: 'Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxia
 
 **Junteng Liu is the first author.**
 
-- Venue: arXiv preprint, 2025 (the source record lists this work as "Published on Arxiv").
+- Venue: arXiv preprint, 2025.
 - Authors: Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
 - Code repository: `Vision4Chart`.
