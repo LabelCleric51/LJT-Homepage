@@ -42,6 +42,19 @@ author_profile: true
 - Hallucination in Vision-Language Models (VLM)
 - LLM Truthfulness and Interpretability
 
+## Skills
+- Natural Language Processing (NLP)
+- Machine Learning
+- Large Language Models (LLMs)
+- Vision-Language Models (VLMs)
+- Reinforcement Learning
+- Model Interpretability and Truthfulness
+- Hallucination Mitigation
+- Logical Reasoning
+- Chart Understanding
+- Parameter-Efficient Fine-tuning
+- Evaluation Benchmarks
+
 ## Publications
 
 ### First Author Papers
