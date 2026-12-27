@@ -19,6 +19,22 @@ My research focuses on natural language processing and machine learning, with sp
 - **Hallucination in Vision-Language Models (VLM)**
 - **LLM Truthfulness and Interpretability**
 
+## Skills
+
+Based on my research experience and publications, my expertise includes:
+
+- **Natural Language Processing (NLP)**
+- **Machine Learning**
+- **Large Language Models (LLMs)**
+- **Vision-Language Models (VLMs)**
+- **Reinforcement Learning**
+- **Model Interpretability and Truthfulness**
+- **Hallucination Mitigation**
+- **Logical Reasoning**
+- **Chart Understanding**
+- **Parameter-Efficient Fine-tuning**
+- **Evaluation Benchmarks**
+
 ## Experience
 
 ### Research Intern at MINIMAX
